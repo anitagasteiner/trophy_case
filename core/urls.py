@@ -6,3 +6,4 @@ urlpatterns = [
     path('auth/', include('auth_app.api.urls')),
     path('api/', include('achievements_app.api.urls')),
 ]
+
